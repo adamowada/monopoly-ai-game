@@ -1,12 +1,21 @@
 # monopoly-ai-game
 
-Local-only Monopoly-style AI research game with human hotseat play, real Codex AI players, auditable memory, negotiations, contracts, local RAG, and local MCP tooling.
+## Retired on December 19, 2026
+
+Development has ended. This local board game was meant to pit a human against an AI rival who would initiate surprising deals and remember their consequences. In practice, automatic trading excluded human players, accepted deals could leave balances unchanged, and routine turns spent too much time waiting for model calls and animations. The interface often put the next move below the board, out of view.
+
+The project grew into a research platform before the game was fun to play. A separate mock game also let browser tests exercise behavior that the real backend lacked. We retired this version and kept the code for reference, especially the deterministic rules, event replay and regression cases.
+
+- [Retirement assessment](reports/retirement-assessment-bc804f1.md) gives the verdict, scorecard and a smaller experiment worth trying if the idea is revisited.
+- [Detailed code and product review](reports/code-review-bc804f1.md) documents the defects, reproducible scenarios, performance measurements and test results.
+
+The setup instructions and runbook below are historical. Before running tests, read the review's [database and runtime precautions](reports/code-review-bc804f1.md#before-running-it-again).
 
 The detailed operator runbook is [docs/runbook.md](docs/runbook.md).
 
 ## Project Control
 
-`AGENTS.md` and `PLANS.md` define the development workflow. The project-control branch marker remains `feature/phase-0-project-control`, and current supervised work uses `codex-supervisor` state under `.codex-supervisor/`, which is local and not committed.
+`AGENTS.md` and `PLANS.md` describe the original development workflow. The project-control branch marker was `feature/phase-0-project-control`. Supervised work used local, uncommitted `codex-supervisor` state under `.codex-supervisor/`.
 
 ## Quick Start
 
